@@ -1,0 +1,13 @@
+Event Date,Trading Day Used,Event Description,Shock Type,Price on Event Day,1d % Change,3d % Change,5d % Change
+2016-11-30,2016-11-30,OPEC agrees to cut oil production for first time since 2008,OPEC Decision,50.47,7.91,8.86,6.86
+2017-06-05,2017-06-05,"Gulf crisis: Saudi Arabia, UAE, Egypt cut ties with Qatar",Geopolitical,49.47,-2.85,-2.67,-2.39
+2019-09-14,2019-09-13,"Drone attacks hit Saudi Aramco oil facilities, halving output",Infrastructure,60.22,14.61,7.19,6.94
+2020-03-08,2020-03-06,Saudi Arabia-Russia price war begins after failed OPEC+ meeting,OPEC Dispute,45.27,-24.1,-17.78,-26.62
+2020-03-11,2020-03-11,COVID-19 declared global pandemic — global demand collapse begins,Sanctions,35.79,-5.42,-16.04,-19.73
+2021-05-07,2021-05-07,Colonial Pipeline cyberattack disrupts U.S. fuel supply,Infrastructure,68.28,0.06,0.4,-1.8
+2021-12-02,2021-12-02,OPEC+ unexpectedly maintains gradual supply increase despite omicron,OPEC Decision,69.67,4.89,4.89,8.83
+2022-02-24,2022-02-24,Russia invades Ukraine — major supply fears,War,99.08,1.93,1.93,13.98
+2022-03-08,2022-03-08,U.S. bans Russian oil imports,Sanctions,127.98,-14.57,-16.47,-16.47
+2023-10-07,2023-10-06,Hamas-Israel conflict escalates — supply risk in Middle East,Geopolitical,84.58,4.22,3.63,1.68
+2023-12-17,2023-12-15,Houthi rebel attacks on Red Sea oil tankers disrupt shipping lanes,Infrastructure,76.55,1.83,3.5,3.71
+2024-04-15,2024-04-15,OPEC+ announces surprise production cut of 1.5 million barrels/day,OPEC Decision,90.1,-3.12,-3.12,-3.44
